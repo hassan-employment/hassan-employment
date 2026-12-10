@@ -10,7 +10,7 @@ Computer Science student at **City St George's, University of London**.
 
 This account holds my university coursework and early projects. My main work — research software, quantitative finance and my portfolio — lives at **[github.com/hass-nation](https://github.com/hass-nation)**.
 
-### Public repositories
+### Coursework and projects
 
 | Repository | What it is |
 | :-- | :-- |
